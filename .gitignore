@@ -1,0 +1,74 @@
+﻿# Node / React Native / Expo
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+
+# iOS
+ios/build/
+ios/Pods/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+**/*sync/**
+
+# Metro / Cache
+.cache/
+.turbo/
+
+# VSCode
+.vscode/**
+!.vscode/extensions.json
+
+# Dependencies
+node_modules/
+
+# Build outputs
+android/
+ios/
+build/
+dist/
+web-build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.expo/
+.expo-shared/
+.expo/*
+.vscode/
+.DS_Store
+.env
+.env.local
+.env.development
+.env.production
+coverage/
+
+# React Native / Expo
+.expo-dev-client/
+.bundle/
+.expo/*
+
